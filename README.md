@@ -2,7 +2,7 @@
 
 An interactive 3D web map of world cities, symbolized by population. City points are drawn on a 3D scene with a dark gray basemap and global elevation. Each point's size and color are graduated by population using a class breaks renderer. Data is loaded live from a REST service.
 
-[Live map](https://laurenfrick.github.io/WorldCitiesPopulation)
+**Live map:** [https://laurenfrick.github.io/WorldCitiesPopulation](https://laurenfrick.github.io/WorldCitiesPopulation)
 
 - **Author:** Lauren Frick
 - **Context:** Coursework for the Penn State Geospatial Programming and Web Map Development Graduate Certificate
@@ -63,7 +63,7 @@ The color ramp is the seven-class sequential Blues scheme from [ColorBrewer](htt
 ```
 index.html              Page, SDK references, and view container
 style.css               Full-window styling for the view container
-worldCitiesScript.js    Scene, renderer, layer, popup, and legend code
+main.js    Scene, renderer, layer, popup, and legend code
 README.md               This file
 ```
 
