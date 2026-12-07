@@ -62,6 +62,7 @@ The color ramp is the seven-class sequential Blues scheme from [ColorBrewer](htt
 
 ```
 index.html              Page, SDK references, and view container
+style.css               Full-window styling for the view container
 worldCitiesScript.js    Scene, renderer, layer, popup, and legend code
 README.md               This file
 ```
