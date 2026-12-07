@@ -7,9 +7,9 @@ An interactive 3D web map of world cities, symbolized by population. City points
 - **Author:** Lauren Frick
 - **Context:** Coursework for the Penn State Geospatial Programming and Web Map Development Graduate Certificate
 
-<!-- Add a screenshot: save it as images/screenshot.png, then uncomment the line below.
-![Screenshot of the World Cities 3D scene](images/screenshot.png)
--->
+
+[Screenshot of the World Cities 3D scene](images/screenshot.png)
+
 
 ## Project goals
 
