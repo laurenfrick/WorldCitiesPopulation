@@ -1,0 +1,1 @@
+screenshot.png shows a static capture of the World Cities Population 3D scene viewer on a dark gray vector basemap with blue points for each major world city. Point size increases with the city's population.
